@@ -1,0 +1,1 @@
+Web development involves HTML, CSS, and JavaScript. React helps build interactive UIs.

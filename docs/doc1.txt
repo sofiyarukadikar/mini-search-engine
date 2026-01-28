@@ -1,0 +1,1 @@
+Data Structures are essential in computer science. Arrays and linked lists are fundamental.

@@ -1,0 +1,1 @@
+Java is a versatile programming language. It is widely used in backend development.

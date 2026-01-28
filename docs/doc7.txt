@@ -1,0 +1,1 @@
+Computer networks allow devices to communicate. Protocols like TCP/IP are essential.

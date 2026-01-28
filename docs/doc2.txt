@@ -1,0 +1,1 @@
+Algorithms help us solve problems efficiently. Sorting and searching are core topics.
